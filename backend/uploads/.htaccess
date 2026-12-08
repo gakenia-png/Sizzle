@@ -1,0 +1,4 @@
+# Lets Flutter Web (Chrome) load these images from another origin.
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+</IfModule>
